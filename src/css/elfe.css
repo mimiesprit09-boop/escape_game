@@ -1,0 +1,55 @@
+body {
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.femme {
+  width: 63%;
+    height: 755px;
+    position: relative;
+    left: 66px;
+    top: 215px;
+} 
+
+.message{
+     width: 37%;
+    height: 553px;
+    position: relative;
+    left: 1031px;
+    top: -335px;
+
+}
+
+.arriere-plan-montagne {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../asset/image/image.png);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+.terminal {
+    background-color: #0004ffeb;
+    border: none;
+    border-radius: 8px;
+    padding: 5px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    max-width: 650px;
+    width: 50%;
+    text-align: center;
+    line-height: 1.5;
+}

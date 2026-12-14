@@ -1,0 +1,84 @@
+body {
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+}
+
+.cache {
+    display: none;
+}
+
+.arriere-plan-champ {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../asset/image/shared\ image.jpg);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.z-centaure {
+    position: absolute;
+   width: 13vw;
+  height: 55vh;
+  cursor: pointer;
+  top: 4vh;
+  left: 29vw;
+}
+
+.fenetre-inspection {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.90);
+    z-index: 10;
+}
+
+#centaure:checked ~ .f-centaure{
+    display: block;  
+}
+
+.contenu-inspection {
+    max-width: 450px;
+    margin: auto;
+    text-align: center;
+    font-size: 20px;
+}
+
+#femme {
+   width: 167%;
+  height: 562px;
+  position: relative;
+ left: -564px;
+  top: 215px;
+} 
+
+
+.terminal {
+    background-color: #0004ffeb;
+    border: none;
+    border-radius: 8px;
+    padding: 5px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    max-width: 650px;
+    width: 50%;
+    text-align: center;
+    line-height: 1.5;
+}
+
+h2 {
+  text-align: center;
+  position: relative;
+  top: -166px;
+}
